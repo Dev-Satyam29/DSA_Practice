@@ -8,7 +8,8 @@ class Solution:
         return ans
     def findMirrorException(self, nums: list[int]) -> int:
         d=len(nums)
-        for i in nums:
+        t=set(nums)
+        for i in t:
             if self.reverse(i) not in nums:
                 return i
         return -1
